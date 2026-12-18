@@ -1,4 +1,6 @@
-# JalaSetu
+<p align="center">
+  <img src="docs/banner.svg" alt="JalaSetu: farm-pond siting from terrain and rainfall" width="100%">
+</p>
 
 ## Farm-Pond Siting and Catchment Analysis
 
