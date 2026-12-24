@@ -21,6 +21,10 @@ design, or statutory approval.
 **New:** Location Recommendation API for finding the 10 closest locations from
 a 10,000-node dataset using shortest-path routing. See [Location API](#location-recommendation-api).
 
+[![JalaSetu tour: search a point, recommend a pond site, then read the catchment and rainfall results](docs/media/demo.gif)](docs/media/tour.mp4)
+
+Click for the [sharper video](docs/media/tour.mp4).
+
 ---
 
 ## Contents
@@ -283,6 +287,12 @@ runs and says that infrastructure could not be checked.
 
 The sidebar has its own scroll area so all controls, results, alternatives,
 hydrology details, and processing notes remain accessible on smaller screens.
+
+| Point selected, with nearby infrastructure to avoid | Recommended site, footprint and catchment |
+|---|---|
+| [![Point selected inside the demo contours, with the infrastructure checklist](docs/media/plan.jpg)](docs/media/plan.jpg) | [![Top-ranked pond site with its footprint, catchment and score](docs/media/results.jpg)](docs/media/results.jpg) |
+| **Local rainfall regime on the Terrain base map** | **Dark theme** |
+| [![Monthly rainfall and design storm from Open-Meteo, on the Terrain base map](docs/media/rainfall.jpg)](docs/media/rainfall.jpg) | [![Results panel in the dark theme](docs/media/dark.jpg)](docs/media/dark.jpg) |
 
 ---
 
